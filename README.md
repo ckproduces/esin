@@ -8,6 +8,10 @@
   and writes the WhatsApp messages. The instructor approves with one tap.
 </p>
 
+<p align="center">
+  <a href="https://ckproduces.github.io/esin/"><b>Open the app →</b></a>
+</p>
+
 ![Plan screen](docs/plan.jpg)
 
 This repository is the MVP, built around a kite school in Akyaka, Muğla. The interface is in Turkish.
@@ -101,6 +105,8 @@ npm run dev
 ```
 
 Then open the address Vite prints. `npm run build` type-checks and builds for production.
+
+Every push to `main` is built and published to [ckproduces.github.io/esin](https://ckproduces.github.io/esin/) by the workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
 
 Built with React 19, TypeScript and Vite.
 
